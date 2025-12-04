@@ -22,6 +22,7 @@ import {
   calculateDividedSum,
 } from "./modul.mjs";
 
+
 const products39 = [
   { name: "Laptop", tags: "electronics,computers" },
   { name: "Desk", tags: "furniture,office" },
